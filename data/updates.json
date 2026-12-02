@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-02",
+  "items": [
+    {
+      "id": "wktt-thanksgiving-ad",
+      "date": "2026-12-02",
+      "category": "updates",
+      "status": "rumor",
+      "titleEn": "WKTT Thanksgiving ad",
+      "titleAr": "إعلان عيد الشكر على إذاعة WKTT",
+      "summaryAr": "ظهر إعلان عيد الشكر على إذاعة «WKTT»، وهو غير موجود في ملاحظات التحديث. الجمهور يتوقع محتوى مرتبطًا بالموسم، و«Rockstar» لم تؤكد ذلك.",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6-seems-to-be-secretly-sprinkling-in-new-holiday-content"
+        }
+      ]
+    },
+    {
+      "id": "digital-foundry-no-downgrade",
+      "date": "2026-12-02",
+      "category": "updates",
+      "status": "confirmed",
+      "titleEn": "Digital Foundry on the patches",
+      "titleAr": "ديجيتال فاوندري عن التحديثات",
+      "summaryAr": "«Digital Foundry» تقول إن التحديثات لم تخفّض جودة الرسوم. ما بدا تغيّرًا في الصورة يفسّره إصلاح الطقس وزيادة الغيوم. التحديث «1.003.000» يتضمن 117 إصلاحًا، ومن غير محتوى جديد.",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "Kotaku",
+          "url": "https://kotaku.com/gta-6-downgrade-conspirators-digital-foundry-patch-notes-rockstar-2001002593"
+        }
+      ]
+    },
+    {
+      "id": "goty-polls-dec-2026",
+      "date": "2026-12-02",
+      "category": "updates",
+      "status": "confirmed",
+      "titleEn": "TIME rank and award polls",
+      "titleAr": "ترتيب تايم واستطلاعات الجوائز",
+      "summaryAr": "«TIME» وضعت «GTA VI» في المركز الأول بين ألعاب 2026. الجولة الثانية من «Players' Voice» في «The Game Awards» تفتح في 3 ديسمبر. استطلاعات «PlayStation Blog» مفتوحة حتى 9 ديسمبر. حفل «The Game Awards» يوم 11 ديسمبر الساعة 3:30 فجرًا بتوقيت الرياض.",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "TIME",
+          "url": "https://time.com/article/2026/12/01/the-10-best-video-games-of-2026/"
+        },
+        {
+          "label": "The Game Awards",
+          "url": "https://thegameawards.com/brackets/players-voice-1"
+        },
+        {
+          "label": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/01/playstation-blog-game-of-the-year-awards-2026-nominees-announced-voting-polls-open/"
+        }
+      ]
+    },
+    {
+      "id": "panini-trading-cards",
+      "date": "2026-12-02",
+      "category": "updates",
+      "status": "rumor",
+      "titleEn": "Panini GTA VI trading cards",
+      "titleAr": "بطاقات بانيني للعبة",
+      "summaryAr": "أعلنت «Panini» رسميًا في 24 نوفمبر مجموعة بطاقات «GTA VI». تقرير يتحدث عن صدورها في 18 ديسمبر، بعدد 70 بطاقة، وصندوق بسعر يقارب 100 دولار.",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "Panini America",
+          "url": "https://blog.paniniamerica.net/panini-and-rockstar-games-announce-grand-theft-auto-vi-trading-card-collection/"
+        },
+        {
+          "label": "GTA 6 Date",
+          "url": "https://gta6date.com/gta-6-panini-cards-december-18-release-100-dollars/"
+        }
+      ]
+    },
+    {
+      "id": "no-paws-clause",
+      "date": "2026-12-02",
+      "category": "side-missions",
+      "status": "confirmed",
+      "titleEn": "No Paws Clause",
+      "titleAr": "إنقاذ بزي الفرو",
+      "summaryAr": "حدث عشوائي لإنقاذ شخص بزي فرو. يظهر ليلًا بعد الفصل الثالث، والخيار بين مبلغ أو سلاح.",
+      "detailsAr": "يظهر ليلًا على «Miramar Drive» داخل «Crosstown». الخيار بين 15,000 دولار أو «Furry DW-9 SMG».",
+      "location": "Miramar Drive, Crosstown",
+      "unlock": "After Chapter 3",
+      "chapterGate": 3,
+      "spoiler": false,
+      "missable": false,
+      "reward": "$15,000 or Furry DW-9 SMG",
+      "sources": [
+        {
+          "label": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-furry-rescue-mission-is-a-little-weird-but-the-rewards-are-worth-it/"
+        }
+      ]
+    },
+    {
+      "id": "undaunted-yacht",
+      "date": "2026-12-02",
+      "category": "secrets",
+      "status": "rumor",
+      "titleEn": "Undaunted yacht",
+      "titleAr": "يخت أنداونتد",
+      "summaryAr": "دفتر داخل طائرة محطمة في «Grassrivers» يقود إلى يخت كارتل غرب «Bobcat Key».",
+      "detailsAr": "على اليخت فلوس ومخدرات. سلاح «Vatra SMG» في قاع البحر.",
+      "location": "Grassrivers; west of Bobcat Key",
+      "spoiler": false,
+      "missable": false,
+      "reward": "Cash, drugs, Vatra SMG",
+      "sources": [
+        {
+          "label": "GameRant",
+          "url": "https://gamerant.com/gta-6-where-find-undaunted-yacht-colombian-cartel-boat-easter-egg/"
+        }
+      ]
+    },
+    {
+      "id": "martha-lyle-hideouts",
+      "date": "2026-12-02",
+      "category": "secrets",
+      "status": "confirmed",
+      "titleEn": "Martha and Lyle hideouts",
+      "titleAr": "مخابئ مارثا ولايل",
+      "summaryAr": "مخابئ «Martha» و«Lyle» في «Bonanza» فيها أسلحة وسيارة وبطاقة.",
+      "detailsAr": "الموجود: «Lyle's H&L Revolver»، و«Martha's 1922» pistol، وسيارة «Martha's Vamos»، وبطاقة «Brianna Blue».",
+      "location": "Bonanza",
+      "spoiler": false,
+      "missable": false,
+      "reward": "Lyle's H&L Revolver, Martha's 1922 pistol, Martha's Vamos, Brianna Blue card",
+      "sources": [
+        {
+          "label": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-bonnie-clyde-martha-lyle/"
+        }
+      ]
+    },
+    {
+      "id": "christmas-house-key-lento",
+      "date": "2026-12-02",
+      "category": "secrets",
+      "status": "confirmed",
+      "titleEn": "Christmas House",
+      "titleAr": "بيت عيد الميلاد",
+      "summaryAr": "بيت عيد الميلاد في «Key Lento» فيه قارب «Rudolph Tao» ضمن «WAiNK»، ويمكن مداعبة «Festive Poodle».",
+      "location": "Key Lento",
+      "spoiler": false,
+      "missable": false,
+      "reward": "Rudolph Tao boat, Festive Poodle",
+      "sources": [
+        {
+          "label": "Insider Gaming",
+          "url": "https://insider-gaming.com/christmas-house-gta-6/"
+        }
+      ]
+    },
+    {
+      "id": "apollo-aggregates-warehouse",
+      "date": "2026-12-02",
+      "category": "secrets",
+      "status": "confirmed",
+      "titleEn": "Apollo Aggregates warehouse",
+      "titleAr": "مستودع أبولو أغريغيتس",
+      "summaryAr": "مستودع «Apollo Aggregates» في «Hamlet» فيه كوكايين وفواتير معلّمة، وبطاقة «Silver Leroy Rook» بقيمة تقارب 6,000 دولار.",
+      "location": "Hamlet",
+      "spoiler": false,
+      "missable": false,
+      "reward": "Cocaine, marked bills, Silver Leroy Rook (~$6,000)",
+      "sources": [
+        {
+          "label": "GTA Boom",
+          "url": "https://www.gtaboom.com/gta-6-apollo-aggregates-warehouse-stash-5820"
+        }
+      ]
+    },
+    {
+      "id": "dec-2-easter-eggs",
+      "date": "2026-12-02",
+      "category": "secrets",
+      "status": "rumor",
+      "titleEn": "December 2 easter eggs",
+      "titleAr": "بيضات 2 ديسمبر",
+      "summaryAr": "تقرير 2 ديسمبر يذكر ضريح «Birds Aren't Real»، ولافتة «Carcer City»، وسيارة «Jurassic Park Explorer»، وحطام «Meerwunder»، ومبلغ 5,000 دولار كاحتياطي، و«black hole» داخل غرفة طقس «7304».",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "Every Easter Egg",
+          "url": "https://everyeasteregg.com/news/2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "early-money-spots",
+      "date": "2026-12-02",
+      "category": "player-discoveries",
+      "status": "rumor",
+      "titleEn": "Early money spots",
+      "titleAr": "أماكن فلوس مبكرة",
+      "summaryAr": "فيديو يعرض أماكن فلوس مبكرة: كشك سرطان البحر حوالي 11,000 دولار، وبيت محترق 5,000 دولار، و«Thirsty Wolf»، ومخبأ «Watson Bay».",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "Raah Safehouse",
+          "url": "https://raahsafehouse.com/this-week/"
+        }
+      ]
+    },
+    {
+      "id": "psnprofiles-platinums-dec-2",
+      "date": "2026-12-02",
+      "category": "trophies",
+      "status": "confirmed",
+      "titleEn": "PSNProfiles platinum count",
+      "titleAr": "عدد البلاتينيوم في 2 ديسمبر",
+      "summaryAr": "حسب «PSNProfiles» في 2 ديسمبر: 66 بلاتينيوم، بنسبة 0.05% من 138,434 مالكًا. في 1 ديسمبر كان العدد 41.",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "PSNProfiles",
+          "url": "https://psnprofiles.com/trophies/43531-grand-theft-auto-vi"
+        }
+      ]
+    },
+    {
+      "id": "youtube-uploads-dec-2",
+      "date": "2026-12-02",
+      "category": "videos",
+      "status": "rumor",
+      "titleEn": "New YouTube uploads",
+      "titleAr": "مقاطع يوتيوب جديدة",
+      "summaryAr": "من أحدث المقاطع: «TmarTn2» بعنوان «First Major Update» بمشاهدات تقارب 443 ألف، و«T5G» بعنوان «25 Ways GTA 6 TROLLED Players» بمشاهدات تقارب 197 ألف، و«Typical Gamer» بعنوان «Secret Bunker» بمشاهدات تقارب 163 ألف.",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=F-7CL4Unuow"
+        }
+      ]
+    }
+  ]
+}
