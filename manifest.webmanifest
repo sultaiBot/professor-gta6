@@ -1,0 +1,31 @@
+{
+  "name": "البروفسور — دفتر Vice City",
+  "short_name": "البروفسور",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/professor-gta6/",
+  "scope": "/professor-gta6/",
+  "display": "standalone",
+  "background_color": "#12060e",
+  "theme_color": "#ff4d9a",
+  "icons": [
+    {
+      "src": "/professor-gta6/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/professor-gta6/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/professor-gta6/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
