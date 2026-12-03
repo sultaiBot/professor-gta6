@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "items": [
     {
       "id": "wktt-thanksgiving-ad",
@@ -247,6 +247,279 @@
         {
           "label": "YouTube",
           "url": "https://www.youtube.com/watch?v=F-7CL4Unuow"
+        }
+      ]
+    },
+    {
+      "id": "rob-nelson-three-protagonists",
+      "date": "2026-12-03",
+      "category": "updates",
+      "status": "confirmed",
+      "titleEn": "Rob Nelson (Slate): Rockstar considered three protagonists, then one, before the Jason & Lucia couple",
+      "titleAr": "روكستار كانت ناوية على ثلاث شخصيات",
+      "summaryAr": "«Rob Nelson» من روكستار قال لمجلة «Slate» إنهم فكروا بثلاث أبطال، وبعدين ببطل واحد، لين جتهم فكرة الثنائي «Jason» و«Lucia». كلام مطورين بس وما يغيّر شي باللعبة.",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "gamesradar.com",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-almost-had-three-protagonists-says-rockstars-rob-nelson-but-jason-and-lucia-was-the-a-ha-moment/"
+        },
+        {
+          "label": "gamesradar.com",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-focuses-on-romance-because-showing-people-in-love-became-the-most-subversive-thing-we-could-do-in-a-polarized-world-rockstar-lead-says/"
+        }
+      ]
+    },
+    {
+      "id": "greensboro-police-calls-drop",
+      "date": "2026-12-03",
+      "category": "updates",
+      "status": "confirmed",
+      "titleEn": "Greensboro Police: calls for service fell in the week after GTA VI launched",
+      "titleAr": "شرطة «Greensboro»: البلاغات نزلت بعد نزول اللعبة",
+      "summaryAr": "شرطة «Greensboro» الأمريكية قالت إن بلاغات السرقة والهوشات نزلت 50% وسرقة السيارات 33% بالأسبوع اللي بعد نزول اللعبة. وقالوا إنهم ما يقدرون يأكدون إن اللعبة هي السبب. خبر من الواقع وما له دخل بمحتوى اللعبة.",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "dexerto.com",
+          "url": "https://www.dexerto.com/gta/police-say-robbery-calls-fell-50-after-gta-6-launch-3433402/"
+        },
+        {
+          "label": "officer.com",
+          "url": "https://www.officer.com/investigations/news/55422459/greensboro-police-report-drop-in-robberies-auto-thefts-after-gta-6-release"
+        }
+      ]
+    },
+    {
+      "id": "awards-dec-3",
+      "date": "2026-12-03",
+      "category": "updates",
+      "status": "confirmed",
+      "titleEn": "Awards: PS Blog Players' Choice (November) poll open; TGA Players' Voice Round 2 opens Dec 3",
+      "titleAr": "الجوائز: تصويت «Players' Choice» والجولة الثانية من «Players' Voice»",
+      "summaryAr": "مدونة بلايستيشن فتحت تصويت أفضل لعبة لشهر نوفمبر، واللعبة من ضمن الأسماء. الجولة الثانية من «Players' Voice» تفتح اليوم 3 ديسمبر، لكن العشر ألعاب المتأهلة ما انعلنت لحد الحين. الحفل يوم 10 ديسمبر.",
+      "detailsAr": "صفحة الجولة الثانية كانت لسه مكتوب فيها «OPENS DEC 3» لما فحصناها الساعة 7:30 مساءً بتوقيت الرياض. المتوقع تفتح 8 مساءً بتوقيت الرياض. الحفل الساعة 3:30 فجر 11 ديسمبر بتوقيت الرياض.",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "blog.playstation.com",
+          "url": "https://blog.playstation.com/2026/12/01/players-choice-vote-for-novembers-best-new-game-2/"
+        },
+        {
+          "label": "thegameawards.com",
+          "url": "https://thegameawards.com/brackets/players-voice-2"
+        },
+        {
+          "label": "x.com",
+          "url": "https://x.com/geoffkeighley/status/2128497480832827773"
+        }
+      ]
+    },
+    {
+      "id": "freddie-hurricane-unlock",
+      "date": "2026-12-03",
+      "category": "side-missions",
+      "status": "confirmed",
+      "titleEn": "How to trigger a hurricane: Freddie's compound (Retest Freddie's Defenses)",
+      "titleAr": "كيف تطلّع إعصار: مجمّع «Freddie»",
+      "summaryAr": "الأعاصير نادرة مرة، ومهمة «Freddie» هي اللي تفتحها. تقتحم مجمّعه في «North Leonard County» مرتين، وآخر شي تختار «Leave» عشان تطلع على إعصار مضمون. الجائزة لين 10 آلاف دولار، وتقدر تاخذ سيارته «Freddie's Dubsta».",
+      "detailsAr": "1) روح للمجمّع اللي شمال غرب «Lake Leonida» ولا تتسلق السور لأنه مكهرب. 2) ادفع الكونتينر البرتقالي بالبلدوزر وادخل النفق. شغّل «Focus» عشان تشوف الألغام، وطيّح الدرونز، وجرّب باب الملجأ. 3) انتظر كم يوم باللعبة لين توصلك رسالة «Freddie»، وبعدها ابدأ «Retest Freddie's Defenses». النفق بيكون مسكّر، فاطلع البرج اللي شمال السور ونط على المخزن، وخذ معك سلاح أوتوماتيكي. 4) لما يجي تحذير الإعصار اختار «Leave».",
+      "location": "Freddie's compound, North Leonard County (NW of Lake Leonida)",
+      "reward": "Up to $10,000 + Freddie's Dubsta; hurricanes unlocked",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "polygon.com",
+          "url": "https://www.polygon.com/gta-6-hurricanes-how-to-unlock-freddies-mission/"
+        },
+        {
+          "label": "dexerto.com",
+          "url": "https://www.dexerto.com/wikis/gta-6/how-to-unlock-hurricanes/"
+        },
+        {
+          "label": "youtube.com",
+          "url": "https://www.youtube.com/watch?v=8_NJKbabBM0"
+        }
+      ]
+    },
+    {
+      "id": "powerpyx-card-sets-dec-3",
+      "date": "2026-12-03",
+      "category": "side-missions",
+      "status": "confirmed",
+      "titleEn": "PowerPyx: 4 new Collectible Card Set guides (Dec 3)",
+      "titleAr": "أدلة «PowerPyx» لأربع مجموعات كروت جديدة",
+      "summaryAr": "«PowerPyx» نزّل أدلة أماكن «Nine1Nine Dancers» (36 كرت) و«America's Next Top Hooker» (24) و«Backyard Wrestling» (12) و«Delights Dancers» (18). تحتاج 15 مجموعة كاملة من أصل 18 عشان الـ100%.",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "powerpyx.com",
+          "url": "https://www.powerpyx.com/guide/"
+        },
+        {
+          "label": "gamespot.com",
+          "url": "https://www.gamespot.com/articles/gta-6-collectible-cards-mariana-county/"
+        }
+      ]
+    },
+    {
+      "id": "old-goliath-j-plus-l",
+      "date": "2026-12-03",
+      "category": "secrets",
+      "status": "confirmed",
+      "titleEn": "Old Goliath tree: carve \"J+L\" for a big relationship boost",
+      "titleAr": "شجرة «Old Goliath»: احفر «J+L» وارفع العلاقة",
+      "summaryAr": "في شمال غرب «Ambrosia» جنب «Biff's Gun Supply» فيه شجرة ضخمة اسمها «Old Goliath». جيب «Jason» و«Lucia» مع بعض ومعك سكين، وتفحّص الحفر اللي على الجذع، وبعدها احفر «J+L» وتاخذ دفعة قوية للعلاقة. لو جيت لحالك ما تاخذ شي.",
+      "detailsAr": "أي نوع سكين يمشي، يكفي يكون في الشنطة. تقدر تشتريه من «Biff's Gun Supply». اضغط مطوّل «L2» على الحفر الموجودة، بعدها يطلع لك خيار الحفر من الجهة الثانية واضغط «Triangle». لا تنسى تمسح الشجرة بـ«WAiNK» عشان تاخذ المعلم.",
+      "location": "Old Goliath, NW Ambrosia (Kelly County)",
+      "reward": "Big relationship boost",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "gamerant.com",
+          "url": "https://gamerant.com/gta-6-carve-initials-tree-old-goliath-ambosia-grand-theft-auto-6/"
+        },
+        {
+          "label": "comingsoon.net",
+          "url": "https://www.comingsoon.net/games/news/2236973-gta-6-old-goliath-relationship-boost-easter-egg"
+        }
+      ]
+    },
+    {
+      "id": "undead-nightmare-painting",
+      "date": "2026-12-03",
+      "category": "secrets",
+      "status": "rumor",
+      "titleEn": "Red Dead \"Undead Nightmare\" egg: Ayauhtéotl jade-mask painting (Rialto Islands)",
+      "titleAr": "لوحة «Undead Nightmare» في «Rialto Islands»",
+      "summaryAr": "فيه لوحة لـ«Ayauhtéotl» ماسك القناع الأخضر الملعون من «Red Dead Redemption: Undead Nightmare». تلقاها داخل كراج في أبعد مبنى شمال «Rialto Islands». ما تحتاج تفعيل، بس ادخل وشوف.",
+      "location": "Northernmost building, Rialto Islands (garage)",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "vicecitytimes.com",
+          "url": "https://vicecitytimes.com/news/gta-6-undead-nightmare-easter-egg-jade-mask/"
+        },
+        {
+          "label": "x.com",
+          "url": "https://x.com/leonidarepo/status/2128521389980221585"
+        }
+      ]
+    },
+    {
+      "id": "dec-3-easter-eggs",
+      "date": "2026-12-03",
+      "category": "secrets",
+      "status": "rumor",
+      "titleEn": "Dec 3 easter-egg roundup: Gnome Village, $1.4M Royal Oak watch, Dumpster Lawyer, Arthur Morgan hat and more",
+      "titleAr": "بيض عيد الفصح المنشور 3 ديسمبر",
+      "summaryAr": "بلاغات جديدة ما تأكدنا منها: قرية أقزام «Gnome Village» في جنوب غرب «Lummox County»، وساعة «Royal Oak» يقولون قيمتها 1.4 مليون في «Belpoint»، و«Dumpster Lawyer» محامي ساكن في براميل الزبالة، وقبعة مثل قبعة «Arthur Morgan» في حراج «Orchard Avenue» بـ«Port Gellhorn»، وسيارة «Truffade Thrax» محروسة في «Spa Splendido».",
+      "detailsAr": "وفيه بعد: صندوق أدوات «Dexter» فوق السطح، وسرقة «Fishing Shacks» في «Wetman Bay»، ولمحات لـ«Vice City» لو سرقت «Payday Loans» في «Little Cuba» أو طلبت «Apple Martini» في «Ocean View Rooftop Bar»، ولوحة سيارة «ASSMAN» من مسلسل «Seinfeld».",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "everyeasteregg.com",
+          "url": "https://everyeasteregg.com/news/2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "pacifist-run-45h",
+      "date": "2026-12-03",
+      "category": "player-discoveries",
+      "status": "rumor",
+      "titleEn": "First no-kill (pacifist) story run: about 45 hours",
+      "titleAr": "أول لاعب يختم القصة بدون ولا قتلة",
+      "summaryAr": "اللاعب «Gabriel Harry» ختم القصة الرئيسية وعداد القتل صفر، وأخذت منه 45 ساعة تقريباً. استخدم علامات «Focus» الصفراء اللي ما تقتل، وتجنّب يطيّح أحد جنب الموية، وكل ما زاد العداد رجع للحفظ.",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "polygon.com",
+          "url": "https://www.polygon.com/gta-6-nonlethal-playthrough-interview/"
+        },
+        {
+          "label": "beebom.com",
+          "url": "https://beebom.com/gta-6-non-lethal-pacifist-run/"
+        }
+      ]
+    },
+    {
+      "id": "race-hang-back-tactic",
+      "date": "2026-12-03",
+      "category": "player-discoveries",
+      "status": "rumor",
+      "titleEn": "Street-race tip: stay mid-pack to beat the rubber-banding",
+      "titleAr": "حيلة السباقات: خلك بالنص",
+      "summaryAr": "لاعبين في إكس يقولون إن ذكاء السباقات يلحقك غصب عنك. الحل إنك تمشي بنص المجموعة وتخلي البوست للنهاية. وانتبه من الصدمات لأن الخراب يطلع معك برا السباق.",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "x.com",
+          "url": "https://x.com/i/trending/2127847604323230012"
+        }
+      ]
+    },
+    {
+      "id": "psnprofiles-platinums-dec-3",
+      "date": "2026-12-03",
+      "category": "trophies",
+      "status": "confirmed",
+      "titleEn": "PSNProfiles Dec 3: 75 Platinums of about 141,824 owners",
+      "titleAr": "«PSNProfiles»: البلاتين وصل 75 لاعب",
+      "summaryAr": "حسب «PSNProfiles»، 75 لاعب أخذوا البلاتين من أصل 141,824 مالك تقريباً، وأمس كانوا 66. الموقع حجب السحب المباشر، فالرقم مأخوذ من نسخة محرك البحث. وفي «TrueTrophies» فيه 22 لاعب كمّلوها من أصل 111,209.",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "psnprofiles.com",
+          "url": "https://psnprofiles.com/trophies/43531-grand-theft-auto-vi"
+        },
+        {
+          "label": "truetrophies.com",
+          "url": "https://www.truetrophies.com/game/Grand-Theft-Auto-VI/trophies"
+        }
+      ]
+    },
+    {
+      "id": "youtube-uploads-dec-3",
+      "date": "2026-12-03",
+      "category": "videos",
+      "status": "rumor",
+      "titleEn": "Top new YouTube uploads (Dec 2–3)",
+      "titleAr": "أقوى مقاطع يوتيوب الجديدة",
+      "summaryAr": "«Techno Gamerz» بمقطع «I STOLE MY DREAM CAR» قرّب من 3.79 مليون مشاهدة. «MrRoflWaffles» بـ«Secret Update» حوالي 252 ألف. «Digital Foundry» عن أداة «Veyra NR» (أداة كمبيوتر مو رسمية) حوالي 250 ألف. «JorRaptor» حوالي 147 ألف. و«IGN» بمقطع «How To Trigger a Hurricane» حوالي 128 ألف.",
+      "spoiler": false,
+      "missable": false,
+      "sources": [
+        {
+          "label": "youtube.com",
+          "url": "https://www.youtube.com/watch?v=XEwWmbgITco"
+        },
+        {
+          "label": "youtube.com",
+          "url": "https://www.youtube.com/watch?v=xVK3czDzaXU"
+        },
+        {
+          "label": "youtube.com",
+          "url": "https://www.youtube.com/watch?v=2QsHC1p_hHE"
+        },
+        {
+          "label": "youtube.com",
+          "url": "https://www.youtube.com/watch?v=AnFhMcvBcFY"
+        },
+        {
+          "label": "youtube.com",
+          "url": "https://www.youtube.com/watch?v=8_NJKbabBM0"
         }
       ]
     }
