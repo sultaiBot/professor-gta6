@@ -1,5 +1,5 @@
 {
-  "name": "البروفسور — دفتر Vice City",
+  "name": "البروفسور v5 — تروفيز وتجميعات GTA VI",
   "short_name": "البروفسور",
   "lang": "ar",
   "dir": "rtl",
@@ -7,7 +7,7 @@
   "scope": "/professor-gta6/",
   "display": "standalone",
   "background_color": "#12060e",
-  "theme_color": "#ff4d9a",
+  "theme_color": "#12060e",
   "icons": [
     {
       "src": "/professor-gta6/icon-192.png",
@@ -27,5 +27,6 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ]
+  ],
+  "id": "/professor-gta6/"
 }
